@@ -1,0 +1,138 @@
+:root {
+  --cyan:#00e5ff;
+  --dark:#0a0f14;
+  --card:#111820;
+  --text:#fff;
+  --border:#003844;
+}
+
+* { box-sizing:border-box; font-family:Arial, sans-serif; }
+
+body {
+  background:var(--dark);
+  color:var(--text);
+  margin:20px;
+  display:flex;
+  justify-content:center;
+}
+
+.container {
+  width:100%;
+  max-width:900px;
+  position:relative;
+  padding-top:60px; /* ensures extra space under corner icons */
+}
+
+/* ✅ FIXED PROFILE ICON (TOP LEFT) */
+#corner-auth {
+  position: fixed;
+  top: 0;
+  left: 0;
+  margin: 12px;
+  z-index: 9999;
+}
+
+/* ✅ FIXED UPLOAD ICON (TOP RIGHT) */
+#corner-upload {
+  position: fixed;
+  top: 0;
+  right: 0;
+  margin: 12px;
+  z-index: 9999;
+}
+
+#corner-btn, #upload-btn {
+  font-size:20px;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:var(--card);
+  border:1px solid var(--border);
+  cursor:pointer;
+  color:var(--cyan);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+#corner-menu {
+  position: fixed;
+  top: 60px;
+  left: 12px;
+  background:var(--card);
+  padding:10px;
+  border-radius:8px;
+  display:none;
+  flex-direction:column;
+  gap:6px;
+  border:1px solid var(--border);
+  z-index:9999;
+  min-width:140px;
+}
+
+#corner-menu button {
+  background:#0d1b22;
+  border:none;
+  padding:6px 10px;
+  border-radius:6px;
+  color:var(--cyan);
+  cursor:pointer;
+  font-size:0.9rem;
+  text-align:left;
+}
+
+.card {
+  background:var(--card);
+  padding:14px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  box-shadow:0 4px 12px rgba(0,229,255,0.12);
+  margin-bottom:14px;
+}
+
+input, textarea {
+  width:100%;
+  padding:10px 12px;
+  border-radius:7px;
+  border:1px solid var(--border);
+  background:#0d1b22;
+  color:white;
+  margin-top:6px;
+  outline:none;
+  font-size:0.95rem;
+}
+
+textarea { min-height:80px; resize:vertical; }
+
+.row {
+  display:flex;
+  justify-content:center;
+  margin-top:10px;
+}
+
+.row button {
+  background:var(--cyan);
+  color:black;
+  padding:8px 14px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.list { list-style:none; padding:0; }
+
+.list li {
+  background:#0d1b22;
+  color:var(--cyan);
+  border:1px solid var(--border);
+  margin-top:6px;
+  padding:10px;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:0.95rem;
+}
+
+.small { font-size:0.85rem; color:#90a4ae; }
+
+footer { text-align:center; margin-top:10px; font-size:0.85rem; color:var(--muted, #90a4ae); }

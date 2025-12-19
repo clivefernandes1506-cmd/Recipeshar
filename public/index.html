@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecipeShare — student project (m00991801)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<div class="container">
+
+  <!-- Top-right account menu -->
+  <div id="corner-auth">
+    <button id="corner-btn" aria-label="Account Menu">👤</button>
+    <div id="corner-menu" style="display:none;">
+      <button id="show-login">Login</button>
+      <button id="show-register">Register</button>
+      <button id="do-logout" style="display:none;">Logout</button>
+    </div>
+  </div>
+
+  <!-- Upload recipe button -->
+  <div id="corner-upload">
+    <button id="upload-btn" aria-label="Add Recipe">➕</button>
+  </div>
+
+  <header>
+    <h1>RecipeShare</h1>
+    <div class="meta">
+      Student: <strong>Zeurus</strong> — ID: <strong>m00991801</strong>
+    </div>
+  </header>
+
+  <!-- FEED BUTTON -->
+  <section class="card" style="text-align:center;">
+    <button id="feed-btn" class="btn" style="padding:10px 20px; font-size:16px;">
+      🔥 My Feed
+    </button>
+  </section>
+
+  <!-- Register -->
+  <section class="card" id="register-card" style="display:none;">
+    <h3>Register</h3>
+    <input id="reg-user" placeholder="Username" />
+    <input id="reg-pass" type="password" placeholder="Password" />
+    <button id="do-register">Create Account</button>
+  </section>
+
+  <!-- Login -->
+  <section class="card" id="login-card" style="display:none;">
+    <h3>Login</h3>
+    <input id="login-user" placeholder="Username" />
+    <input id="login-pass" type="password" placeholder="Password" />
+    <button id="do-login">Login</button>
+  </section>
+
+  <!-- Create Recipe -->
+  <section class="card" id="create-card" style="display:none;">
+    <h3>Add Recipe 🍽️</h3>
+    <input id="r-title" placeholder="Dish name" />
+    <input id="r-ingredients" placeholder="Ingredients (comma separated)" />
+    <textarea id="r-steps" placeholder="Steps"></textarea>
+
+    <input type="file" id="r-img" accept="image/*" />
+    <img id="img-prev" src="" alt="Preview image" style="display:none;max-width:130px;margin-top:8px;border-radius:6px;" />
+
+    <div class="row">
+      <button id="post-recipe">Post</button>
+    </div>
+  </section>
+
+  <!-- Search Users -->
+  <section class="card">
+    <h3>Find Users</h3>
+    <input id="search-users" placeholder="Search username... press Enter" />
+    <ul id="users-list" class="list"></ul>
+  </section>
+
+  <!-- Search Recipes -->
+  <section class="card">
+    <h3>Search Recipes</h3>
+    <input id="search-recipes" placeholder="Search dish or ingredient... press Enter" />
+    <ul id="recipes-list" class="list"></ul>
+  </section>
+
+  <!-- WEATHER FEATURE -->
+  <section class="card">
+    <h3>Weather</h3>
+    <button id="get-weather" class="btn">Check London Weather 🌤️</button>
+    <div id="weather-box" style="margin-top:10px; min-height:20px;"></div>
+  </section>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
